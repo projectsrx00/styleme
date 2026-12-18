@@ -1,0 +1,143 @@
+.myoutfits-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--bordeaux);
+  background-color: var(--bordeaux-10);
+  border: 1px solid var(--bordeaux-20);
+  border-radius: var(--rayon);
+}
+
+.myoutfits-alert-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--bordeaux);
+  background-color: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.myoutfits-alert-close:hover {
+  background-color: var(--bordeaux-20);
+}
+
+.myoutfits-empty-button {
+  margin-top: 18px;
+}
+
+.myoutfits-tabs {
+  display: inline-flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  padding: 4px;
+  background-color: var(--beige);
+  border-radius: 999px;
+}
+
+.myoutfits-tab {
+  padding: 9px 22px;
+  font-family: var(--font-texte);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--gris);
+  background-color: transparent;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.myoutfits-tab:hover {
+  color: var(--bordeaux);
+}
+
+.myoutfits-tab-active,
+.myoutfits-tab-active:hover {
+  color: var(--blanc);
+  background-color: var(--bordeaux);
+}
+
+.myoutfits-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.myoutfits-tools .search-bar {
+  flex: 1;
+  min-width: 240px;
+}
+
+.myoutfits-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.myoutfits-filters select {
+  width: auto;
+  min-width: 170px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.myoutfits-reset {
+  height: 42px;
+}
+
+.myoutfits-count {
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+  color: var(--gris);
+}
+
+@media (max-width: 700px) {
+  .myoutfits-tabs {
+    display: flex;
+  }
+
+  .myoutfits-tab {
+    flex: 1;
+    padding: 9px 12px;
+  }
+
+  .myoutfits-tools {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .myoutfits-tools .search-bar {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .myoutfits-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .myoutfits-filters select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .myoutfits-reset {
+    width: 100%;
+  }
+}

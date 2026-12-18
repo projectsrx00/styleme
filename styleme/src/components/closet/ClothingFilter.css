@@ -1,0 +1,55 @@
+.clothing-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 18px 20px;
+  background-color: var(--blanc);
+  border: 1px solid var(--bordeaux-10);
+  border-radius: var(--rayon-grand);
+  box-shadow: var(--ombre-douce);
+}
+
+.clothing-filter-field {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 170px;
+}
+
+.clothing-filter-field label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: var(--gris);
+}
+
+.clothing-filter-field select {
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.clothing-filter-reset {
+  flex-shrink: 0;
+  height: 42px;
+}
+
+@media (max-width: 700px) {
+  .clothing-filter {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .clothing-filter-field {
+    flex: none;
+    min-width: 0;
+  }
+
+  .clothing-filter-reset {
+    width: 100%;
+  }
+}

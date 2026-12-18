@@ -1,0 +1,56 @@
+.outfit-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.outfit-form-count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 12px 16px;
+  font-size: 0.88rem;
+  color: var(--noir);
+  background-color: var(--bleu-clair);
+  border-radius: var(--rayon);
+}
+
+.outfit-form-count-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  font-family: var(--font-titre);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--blanc);
+  background-color: var(--bordeaux);
+  border-radius: 999px;
+}
+
+.outfit-form-clothes-error {
+  margin: -8px 0 16px;
+}
+
+.outfit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--bordeaux-10);
+}
+
+@media (max-width: 600px) {
+  .outfit-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .outfit-form-actions .btn {
+    width: 100%;
+  }
+}

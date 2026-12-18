@@ -1,0 +1,133 @@
+.calendar-empty-button {
+  margin-top: 18px;
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+.calendar-layout > .calendar-view {
+  min-width: 0;
+}
+
+.calendar-side {
+  position: sticky;
+  top: 92px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.calendar-side-title {
+  font-size: 1.25rem;
+  text-transform: capitalize;
+}
+
+.calendar-side-empty {
+  padding: 18px 16px;
+  text-align: center;
+  background-color: var(--beige);
+  border-radius: var(--rayon);
+}
+
+.calendar-planning-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.calendar-planning-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background-color: var(--blanc-casse);
+  border: 1px solid var(--bordeaux-10);
+  border-left: 4px solid var(--bordeaux);
+  border-radius: var(--rayon);
+}
+
+.calendar-planning-name {
+  font-size: 1.1rem;
+}
+
+.calendar-planning-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.calendar-planning-style {
+  padding: 3px 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--gris);
+  background-color: var(--beige);
+  border-radius: 999px;
+}
+
+.calendar-planning-note {
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--noir);
+  background-color: var(--blanc);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.calendar-planning-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.calendar-planning-actions .btn {
+  flex: 1;
+}
+
+.calendar-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.calendar-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--bordeaux-10);
+}
+
+@media (max-width: 1100px) {
+  .calendar-layout {
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-side {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .calendar-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .calendar-form-actions .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,183 @@
+.outfit-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--blanc);
+  border: 1px solid var(--bordeaux-10);
+  border-radius: var(--rayon-grand);
+  box-shadow: var(--ombre-douce);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.outfit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ombre-forte);
+}
+
+.outfit-card-preview {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-color: var(--beige);
+}
+
+.outfit-card-grid {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  gap: 2px;
+}
+
+.outfit-card-grid-1 {
+  grid-template-columns: 1fr;
+}
+
+.outfit-card-grid-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.outfit-card-grid-3 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.outfit-card-grid-3 .outfit-card-thumb:first-child {
+  grid-row: 1 / 3;
+}
+
+.outfit-card-grid-4 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.outfit-card-thumb {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  overflow: hidden;
+  background-color: var(--blanc-casse);
+}
+
+.outfit-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.outfit-card-thumb-icon {
+  font-size: 2.4rem;
+  opacity: 0.8;
+}
+
+.outfit-card-more {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-titre);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--blanc);
+  background-color: var(--bordeaux-60);
+}
+
+.outfit-card-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  height: 100%;
+  font-size: 3rem;
+}
+
+.outfit-card-empty p {
+  font-size: 0.85rem;
+  color: var(--gris);
+}
+
+.outfit-card-favorite {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--bordeaux);
+  background-color: var(--blanc);
+  border: none;
+  border-radius: 50%;
+  box-shadow: var(--ombre-douce);
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.outfit-card-favorite:hover {
+  transform: scale(1.1);
+}
+
+.outfit-card-favorite-active {
+  color: var(--blanc);
+  background-color: var(--bordeaux);
+}
+
+.outfit-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px 8px;
+}
+
+.outfit-card-name {
+  font-size: 1.15rem;
+}
+
+.outfit-card-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.outfit-card-style {
+  padding: 3px 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--gris);
+  background-color: var(--beige);
+  border-radius: 999px;
+}
+
+.outfit-card-count {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--bordeaux);
+}
+
+.outfit-card-items {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--gris);
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.outfit-card-actions {
+  display: flex;
+  gap: 10px;
+  padding: 12px 18px 18px;
+}
+
+.outfit-card-actions .btn {
+  flex: 1;
+}

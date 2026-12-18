@@ -1,0 +1,52 @@
+.closet-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--bordeaux);
+  background-color: var(--bordeaux-10);
+  border: 1px solid var(--bordeaux-20);
+  border-radius: var(--rayon);
+}
+
+.closet-alert-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--bordeaux);
+  background-color: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.closet-alert-close:hover {
+  background-color: var(--bordeaux-20);
+}
+
+.closet-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.closet-count {
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+  color: var(--gris);
+}
+
+.closet-empty-button {
+  margin-top: 18px;
+}

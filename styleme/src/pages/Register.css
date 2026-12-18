@@ -1,0 +1,32 @@
+.register-card {
+  max-width: 460px;
+  padding: 34px 36px;
+}
+
+.register-card .login-subtitle {
+  margin-bottom: 20px;
+}
+
+.register-card .form-group {
+  margin-bottom: 14px;
+}
+
+.register-card .btn-block {
+  margin-top: 8px;
+}
+
+.register-card .login-footer {
+  margin-top: 18px;
+}
+
+@media (min-width: 901px) {
+  .register-card {
+    margin: 16px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 26px 20px;
+  }
+}

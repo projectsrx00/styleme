@@ -1,0 +1,241 @@
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.dashboard-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 22px 16px;
+  text-align: center;
+  background-color: var(--blanc);
+  border: 1px solid var(--bordeaux-10);
+  border-radius: var(--rayon-grand);
+  box-shadow: var(--ombre-douce);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-stat:hover {
+  text-decoration: none;
+  transform: translateY(-4px);
+  box-shadow: var(--ombre-forte);
+}
+
+.dashboard-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 6px;
+  font-size: 1.4rem;
+  background-color: var(--bleu-clair);
+  border-radius: 50%;
+}
+
+.dashboard-stat-value {
+  font-family: var(--font-titre);
+  font-size: 2.2rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--bordeaux);
+}
+
+.dashboard-stat-label {
+  font-size: 0.85rem;
+  color: var(--gris);
+}
+
+.dashboard-empty-button {
+  margin-top: 18px;
+}
+
+.dashboard-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.dashboard-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dashboard-section-wide {
+  grid-column: 1 / -1;
+}
+
+.dashboard-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dashboard-section-header a {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.dashboard-recent-list,
+.dashboard-category-list,
+.dashboard-upcoming-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dashboard-recent-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dashboard-recent-thumb {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  overflow: hidden;
+  font-size: 1.6rem;
+  background-color: var(--beige);
+  border-radius: var(--rayon);
+}
+
+.dashboard-recent-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dashboard-recent-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dashboard-recent-name {
+  overflow: hidden;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--noir);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-recent-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--gris);
+}
+
+.dashboard-color-dot {
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--bordeaux-20);
+  border-radius: 50%;
+}
+
+.dashboard-category-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dashboard-category-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  color: var(--noir);
+}
+
+.dashboard-category-count {
+  font-weight: 600;
+  color: var(--bordeaux);
+}
+
+.dashboard-category-track {
+  height: 8px;
+  overflow: hidden;
+  background-color: var(--beige);
+  border-radius: 999px;
+}
+
+.dashboard-category-bar {
+  height: 100%;
+  background-color: var(--bordeaux);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.dashboard-upcoming-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background-color: var(--blanc-casse);
+  border: 1px solid var(--bordeaux-10);
+  border-radius: var(--rayon);
+}
+
+.dashboard-upcoming-date {
+  min-width: 160px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: var(--gris);
+}
+
+.dashboard-upcoming-outfit {
+  flex: 1;
+  font-family: var(--font-titre);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--bordeaux);
+}
+
+@media (max-width: 1000px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-stats {
+    gap: 12px;
+  }
+
+  .dashboard-stat {
+    padding: 16px 10px;
+  }
+
+  .dashboard-stat-value {
+    font-size: 1.8rem;
+  }
+
+  .dashboard-upcoming-item {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .dashboard-upcoming-date {
+    min-width: 100%;
+  }
+}
